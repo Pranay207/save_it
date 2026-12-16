@@ -29,6 +29,7 @@ import com.phi.nance.domain.model.Category
 import com.phi.nance.domain.model.Transaction
 import com.phi.nance.domain.model.TransactionType
 import com.phi.nance.ui.components.formatDashboardAmount
+import com.phi.nance.ui.components.iconRes
 import java.text.SimpleDateFormat
 import java.util.Date
 
