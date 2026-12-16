@@ -8,7 +8,7 @@ permissions:
   contents: read
 
 jobs:
-  baseline:
+  candidate:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
@@ -16,7 +16,7 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: Pranay207/save_it
-          ref: 553cfe10305d81f8e0ea64d90eb636eb71dd6346
+          ref: a083ccd0a8371a7fdd4274d1af03e7fd7636f11e
           persist-credentials: false
 
       - name: Set up JDK 21
@@ -49,7 +49,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: save79-baseline-553cfe1
+          name: save79-candidate-a083ccd
           retention-days: 7
           if-no-files-found: error
           path: |
